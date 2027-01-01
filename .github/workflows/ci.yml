@@ -170,7 +170,7 @@ jobs:
       # Pinned to a commit because this step receives the service account key. That key has
       # Firebase Hosting Admin, so it could also deploy the live site, but no database role;
       # the database deploy key is an environment secret of the deploy job.
-      - uses: FirebaseExtended/action-hosting-deploy@500ac625ca2dd40cbd15f7659af953801858032a # v0.11.0
+      - uses: FirebaseExtended/action-hosting-deploy@29553fc0f0df023a63adbadd02d89f8e4011932a # v0.12.0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_UNLOCK_THE_LAB_WORKSHOP }}
